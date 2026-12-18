@@ -18,6 +18,20 @@ that enables chicken coop monitoring and provides
 access to its features through a custom web application.
 </p>
 
+</td>
+
+<td width="42%" valign="top" align="right">
+
+<img
+src="docs/assets/images/smart-chicken-coop-hero.png"
+alt="Smart Chicken Coop"
+width="100%"
+style="display: block; margin-top: 48px;">
+
+</td>
+</tr>
+</table>
+
 <h2>🎯 Project Goal</h2>
 
 To build an intelligent chicken coop with a custom user interface, a local server, and the ability to expand the system in the future.
@@ -35,20 +49,6 @@ The system operates within the home LAN and does not require cloud infrastructur
 - Custom web-based user interface
 - Responsive design for mobile and desktop
 - Modular and scalable architecture
-
-</td>
-
-<td width="42%" valign="top" align="right">
-
-<img
-src="docs/assets/images/smart-chicken-coop-hero.png"
-alt="Smart Chicken Coop"
-width="100%"
-style="display: block; margin-top: 2px;">
-
-</td>
-</tr>
-</table>
 
 ---
 
